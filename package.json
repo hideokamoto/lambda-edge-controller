@@ -63,8 +63,8 @@
     "access": "public"
   },
   "devDependencies": {
-    "@commitlint/cli": "^19.0.0",
-    "@commitlint/config-conventional": "^19.0.0",
+    "@commitlint/cli": "^21.0.0",
+    "@commitlint/config-conventional": "^21.0.0",
     "@types/bunyan": "^1.8.10",
     "@types/bunyan-format": "^0.2.4",
     "@types/jest": "^29.5.0",
