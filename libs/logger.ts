@@ -1,6 +1,6 @@
 import bunyan from 'bunyan'
 import BunyanFormat from 'bunyan-format'
-export type LogLevel = 'trace' | 'debug' | 'info' | 'warn' | 'error' | 'fatal';
+export type LogLevel = 'trace' | 'debug' | 'info' | 'warn' | 'error' | 'fatal'
 
 export const getLogger = (appName: string): bunyan => {
   return bunyan.createLogger({
