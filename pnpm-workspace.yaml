@@ -1,2 +1,9 @@
-onlyBuiltDependencies:
-  - dtrace-provider
+# pnpm 12 reads allowBuilds and ignores onlyBuiltDependencies. pnpm 10.34 reads
+# allowBuilds as well, so this works before and after the pnpm 12 update.
+allowBuilds:
+  dtrace-provider: true
+  "@parcel/watcher": false
+# Resolve only versions published at least one day ago. pnpm 12 rejects any
+# lockfile entry newer than that, so lockfile updates made on pnpm 10 must not
+# bring one in.
+minimumReleaseAge: 1440
