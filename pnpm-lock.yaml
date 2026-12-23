@@ -187,7 +187,7 @@ importers:
     dependencies:
       '@aws-sdk/client-cloudfront':
         specifier: ^3.0.0
-        version: 3.1194.0
+        version: 3.1195.0
       bunyan:
         specifier: ^1.8.12
         version: 1.8.15
@@ -252,8 +252,8 @@ importers:
 
 packages:
 
-  '@aws-sdk/client-cloudfront@3.1194.0':
-    resolution: {integrity: sha512-+UPlE2s6LGvScMjmCWMV4yNeimZKpqi+6hPlngqijvvtBbwo984iHCm4soeevEFyVmkJACU+WoYPUln4Ngi8XQ==}
+  '@aws-sdk/client-cloudfront@3.1195.0':
+    resolution: {integrity: sha512-KLD4nagHkV/T9h48mbNr8ctkGhTiS0eX8V7TqRbq0c4IAM+6PHzk0W2T/s9YpSSttlXhuHocy9gwe+h/eR2DrA==}
     engines: {node: '>=20.0.0'}
 
   '@aws-sdk/core@3.982.2':
@@ -2712,7 +2712,7 @@ packages:
 
 snapshots:
 
-  '@aws-sdk/client-cloudfront@3.1194.0':
+  '@aws-sdk/client-cloudfront@3.1195.0':
     dependencies:
       '@aws-sdk/core': 3.982.2
       '@aws-sdk/credential-provider-node': 3.973.2
