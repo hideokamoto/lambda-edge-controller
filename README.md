@@ -211,7 +211,7 @@ The examples directory provides:
 
 ### Prerequisites
 
-- Node.js >= 18.18.0 (pnpm 10 needs 18.12+, and the pinned `@typescript-eslint/parser` 7.x needs `^18.18.0 || >=20`)
+- Node.js 22.x, 24.x, or 26.x and later ([end-of-life](https://nodejs.org/en/about/previous-releases) versions are not supported)
 - [pnpm](https://pnpm.io/) (the version is pinned by `packageManager` in `package.json`; `corepack enable` picks it up)
 - AWS credentials with CloudFront permissions
 - TypeScript knowledge
