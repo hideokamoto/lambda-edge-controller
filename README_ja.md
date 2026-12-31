@@ -211,7 +211,7 @@ examplesディレクトリは以下を提供します：
 
 ### 前提条件
 
-- Node.js >= 18.18.0（pnpm 10 は 18.12 以上、固定している `@typescript-eslint/parser` 7.x は `^18.18.0 || >=20` が必要）
+- Node.js 22.x、24.x、または 26.x 以降（[EOL](https://nodejs.org/en/about/previous-releases) の版は対象外）
 - [pnpm](https://pnpm.io/)（バージョンは `package.json` の `packageManager` で固定。`corepack enable` で使われる）
 - CloudFront権限を持つAWS認証情報
 - TypeScriptの知識
